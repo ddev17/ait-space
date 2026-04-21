@@ -50,7 +50,7 @@
     "EnablePush": "Bật thông báo đẩy",
     "NotificationBlockedInBrowser": "Thông báo đã bị chặn trong trình duyệt của bạn. Vui lòng bật thông báo trong cài đặt trình duyệt",
     "General": "Chung",
-    "InboxNotificationsDescription": "Nhận thông báo cá nhân trong hộp thư đến Huly của bạn.",
+    "InboxNotificationsDescription": "Nhận thông báo cá nhân trong hộp thư đến AIT Space của bạn.",
     "PushNotificationsDescription": "Nhận thông báo cá nhân trên máy tính.",
     "CommonNotificationCollectionAdded": "{senderName} đã thêm {collection}",
     "CommonNotificationCollectionRemoved": "{senderName} đã xóa {collection}",

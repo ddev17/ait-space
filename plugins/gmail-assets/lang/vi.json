@@ -37,7 +37,7 @@
     "NewIncomingMessage": "Đã gửi cho bạn một email mới",
     "ConfigLabel": "Email",
     "ConfigDescription": "Tiện ích mở rộng cho tích hợp email Gmail",
-    "GooglePrivacy": "Việc sử dụng và chuyển thông tin nhận được từ Google API của Huly sang bất kỳ ứng dụng nào khác sẽ tuân thủ <a href=\"https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes\" target=\"_blank\">Chính sách Dữ liệu Người dùng Dịch vụ Google API</a>, bao gồm các yêu cầu Sử dụng Hạn chế.",
+    "GooglePrivacy": "Việc sử dụng và chuyển thông tin nhận được từ Google API của AIT Space sang bất kỳ ứng dụng nào khác sẽ tuân thủ <a href=\"https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes\" target=\"_blank\">Chính sách Dữ liệu Người dùng Dịch vụ Google API</a>, bao gồm các yêu cầu Sử dụng Hạn chế.",
     "EmailNotificationsDescription": "Nhận thông báo cá nhân qua email.",
     "FailedToConnect": "Dịch vụ Gmail không khả dụng",
     "TotalMessages": "Tổng tin nhắn:",

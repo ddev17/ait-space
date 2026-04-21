@@ -71,7 +71,7 @@
     "Next": "Tiếp theo",
     "Skip": "Bỏ qua",
     "SignUpCompleted": "Đăng ký hoàn tất",
-    "StartUsingHuly": "Bắt đầu sử dụng Huly",
+    "StartUsingHuly": "Bắt đầu sử dụng AIT Space",
     "PasswordMinLength": "{count, plural, =1 {Mật khẩu phải có ít nhất # ký tự} other {Mật khẩu phải có ít nhất # ký tự}}",
     "PasswordMinSpecialChars": "{count, plural, =1 {Mật khẩu phải chứa ít nhất # ký tự đặc biệt} other {Mật khẩu phải chứa ít nhất # ký tự đặc biệt}}",
     "PasswordMinDigits": "{count, plural, =1 {Mật khẩu phải chứa ít nhất # chữ số} other {Mật khẩu phải chứa ít nhất # chữ số}}",

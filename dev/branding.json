@@ -1,23 +1,30 @@
 {
   "huly.local:8080": {
-    "key": "huly-dev",
-    "title": "Huly",
+    "key": "ait-dev",
+    "title": "AIT Space",
     "protocol": "http",
     "language": "en",
     "lastNameFirst": "true"
   },
   "huly.local:8087": {
-    "key": "huly",
-    "title": "Huly",
+    "key": "ait",
+    "title": "AIT Space",
     "protocol": "http",
     "language": "en",
     "lastNameFirst": "true"
   },
   "host.docker.internal:8087": {
-    "key": "huly-docker",
-    "title": "Huly",
+    "key": "ait-docker",
+    "title": "AIT Space",
     "protocol": "http",
     "language": "en",
+    "lastNameFirst": "true"
+  },
+  "space.aitsoftware.io": {
+    "key": "ait",
+    "title": "AIT Space",
+    "protocol": "https",
+    "language": "vi",
     "lastNameFirst": "true"
   },
   "huly.local:8081": {
@@ -34,10 +41,9 @@
   },
   "host.docker.internal:8088": {
     "key": "tracex-docker",
-    "title": "Huly",
+    "title": "TraceX",
     "protocol": "http",
-    "language": "en",
-    "lastNameFirst": "true"
+    "language": "en"
   },
   "example.localhost": {
     "key": "example",
