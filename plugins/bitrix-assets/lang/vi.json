@@ -1,0 +1,18 @@
+{
+  "string": {
+    "BitrixTokenUrl": "Url mã thông báo Bitrix24",
+    "Bitrix": "",
+    "BitrixDesc": "Tích hợp Bitrix 24",
+    "Settings": "Cấu hình",
+    "NotAllowed": "Không được phép nếu không có quyền quản trị",
+    "BitrixEntityType": "Ánh xạ thực thể",
+    "FieldMapping": "Ánh xạ trường",
+    "AddField": "Thêm ánh xạ",
+    "Attribute": "Thuộc tính",
+    "MapField": "Ánh xạ...",
+    "BitrixImport": "Đồng bộ hóa với Bitrix",
+    "AddMapping": "Thêm ánh xạ thực thể",
+    "ConfigLabel": "Bitrix24",
+    "ConfigDescription": "Tiện ích mở rộng cho tích hợp Bitrix 24"
+  }
+}

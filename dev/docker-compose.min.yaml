@@ -41,21 +41,41 @@ services:
     profiles: ["full"]
   account:
     links: !override []
+    environment:
+      - STATS_URL=
   workspace_cockroach:
     links: !override
       - cockroach
       - minio
+      - transactor_cockroach
+      - account
+    depends_on: !override
+      cockroach:
+        condition: service_started
+      minio:
+        condition: service_healthy
+      redpanda:
+        condition: service_started
+      transactor_cockroach:
+        condition: service_started
+    environment:
+      - STATS_URL=
+      - ACCOUNTS_URL=http://dev-account-1:3000
   collaborator:
     links: !override
       - minio
       - transactor_cockroach
   front:
     links: !override []
+    volumes:
+      - ./prod/dist:/app/dist:ro
   transactor_cockroach:
     links: !override
       - cockroach
       - minio
       - account
+    environment:
+      - STATS_URL=
   export:
     links: !override
       - minio

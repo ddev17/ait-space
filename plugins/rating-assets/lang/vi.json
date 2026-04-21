@@ -1,0 +1,12 @@
+{
+  "string": {
+    "Rating": "Đánh giá",
+    "RatingWidget": "Tiện ích đánh giá",
+    "RatingWidgetEmpty": "Chưa có tài liệu được gắn sao. Để xem các mục ở đây, hãy thêm sao vào tài liệu (nhấp vào biểu tượng sao trên bất kỳ tài liệu nào).",
+    "Level": "Cấp độ",
+    "MonthOps": "{month}: {ops} thao tác",
+    "MonthNoOps": "{month}, Không có thao tác",
+    "AddStar": "Thêm sao",
+    "AddStarAria": "Thêm biểu tượng sao"
+  }
+}

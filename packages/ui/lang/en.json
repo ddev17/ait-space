@@ -59,6 +59,7 @@
     "German": "Deutsch",
     "Japanese": "日本語",
     "Turkish": "Türkçe",
+    "Vietnamese": "Tiếng Việt",
     "MinutesBefore": "{minutes, plural, =1 {a minute before} other {# minutes before}}",
     "HoursBefore": "{hours, plural, =1 {an hour before} other {# hours before}}",
     "DaysBefore": "{days, plural, =1 {a day before} other {# days before}}",

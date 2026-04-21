@@ -1,0 +1,20 @@
+{
+  "string": {
+    "IntegrationLabel": "Huly Mail",
+    "IntegrationDescription": "Kết nối hộp thư Huly của bạn để gửi, nhận và quản lý email",
+    "Connect": "Kết nối",
+    "ConnectHulyMail": "Kết nối hộp thư Huly",
+    "Cancel": "Huỷ",
+    "Email": "Email",
+    "Status": "Trạng thái",
+    "FailedToConnect": "Dịch vụ thư Huly không khả dụng",
+    "TotalMessages": "Tổng số tin nhắn:",
+    "Configure": "Cấu hình thư Huly",
+    "ChannelSpace": "Không gian cho kênh tin nhắn",
+    "PersonSpaceInfo": "Thư sẽ khả dụng cho bạn",
+    "SharedSpaceInfo": "Thư sẽ khả dụng cho tất cả người tham gia không gian",
+    "Mailbox": "Hộp thư",
+    "MailboxesNotConfigured": "Không tìm thấy hộp thư nào",
+    "ConfigureMailBoxes": "Vui lòng thêm hộp thư trong phần `Hộp thư` để bắt đầu"
+  }
+}

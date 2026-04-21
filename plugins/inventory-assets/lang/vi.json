@@ -1,0 +1,25 @@
+{
+  "status": {
+    "CategoryRequired": "Danh mục là bắt buộc",
+    "NameRequired": "Tên là bắt buộc"
+  },
+  "string": {
+    "Categories": "Danh mục",
+    "Category": "Danh mục",
+    "CategoryCreateLabel": "Danh mục",
+    "CreateCategory": "Tạo danh mục",
+    "CreateSubcategory": "Tạo danh mục con",
+    "Inventory": "Tồn kho",
+    "ProductCreateLabel": "Sản phẩm",
+    "CreateProduct": "Tạo sản phẩm",
+    "Products": "Sản phẩm",
+    "Product": "Sản phẩm",
+    "Variant": "Biến thể",
+    "SKU": "SKU",
+    "Variants": "Biến thể",
+    "NoVariantsForProduct": "Không có biến thể nào cho sản phẩm này.",
+    "CreateVariant": "Tạo biến thể",
+    "ConfigLabel": "Tồn kho",
+    "ConfigDescription": "Tiện ích mở rộng quản lý tiện ích mở rộng"
+  }
+}

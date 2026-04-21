@@ -1,0 +1,30 @@
+{
+  "status": {
+    "LoadingPlugin": "Đang tải tiện ích {plugin}...",
+    "UnknownError": "Lỗi không xác định: {message}",
+    "InvalidId": "Id không hợp lệ: {id}",
+    "BadRequest": "Yêu cầu không hợp lệ",
+    "Forbidden": "Bị từ chối truy cập",
+    "Conflict": "Xung đột",
+    "ExpiredLink": "Liên kết mời này đã hết hạn",
+    "Unauthorized": "Chưa xác thực",
+    "UnknownMethod": "Phương thức không xác định: {method}",
+    "InternalServerError": "Lỗi máy chủ nội bộ",
+    "MaintenanceWarning": "Bảo trì theo lịch vào",
+    "MaintenanceWarningTime": "{time, plural, =1 {ít hơn một phút} other {# phút}}",
+    "AccountNotFound": "Không tìm thấy tài khoản hoặc thông tin đăng nhập không chính xác",
+    "AccountNotConfirmed": "Tài khoản chưa được xác nhận",
+    "WorkspaceNotFound": "Không tìm thấy không gian làm việc",
+    "AccountAlreadyExists": "Tài khoản đã tồn tại",
+    "WorkspaceRateLimit": "Máy chủ đang bận, vui lòng đợi một chút và thử lại",
+    "AccountAlreadyConfirmed": "Tài khoản đã được xác nhận",
+    "WorkspaceAlreadyExists": "Không gian làm việc đã tồn tại",
+    "InvalidOtp": "Mã không hợp lệ",
+    "PasswordLoginLocked": "Đăng nhập bằng mật khẩu bị khóa do quá nhiều lần thất bại. Vui lòng sử dụng phương thức đăng nhập OTP để mở khóa tài khoản.",
+    "InviteNotFound": "Không tìm thấy lời mời với email: {email}.",
+    "WorkspaceLimitReached": "Bạn đã đạt giới hạn không gian làm việc. Vui lòng liên hệ chúng tôi...",
+    "ReadOnlyAccount": "Tài khoản khách dùng thử",
+    "SystemAccount": "Tài khoản hệ thống",
+    "SocialIdAlreadyExists": "ID mạng xã hội đã tồn tại"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "string": {
+    "IntegrationLabel": "Trợ Lý AI",
+    "IntegrationDescription": "Trợ lý cá nhân được hỗ trợ bởi AI giúp tổ chức, tự động hóa và tối ưu hóa quy trình làm việc hàng ngày của bạn trên nền tảng",
+    "ConfigLabel": "Trợ Lý AI",
+    "ConfigDescription": "Trợ lý cá nhân được hỗ trợ bởi AI",
+    "Connect": "Kết nối",
+    "Cancel": "Huỷ",
+    "Status": "Trạng thái",
+    "FailedToConnect": "Dịch vụ Trợ lý AI không khả dụng",
+    "Configure": "Cấu hình Trợ lý AI"
+  }
+}

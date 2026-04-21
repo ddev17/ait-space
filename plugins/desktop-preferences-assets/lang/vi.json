@@ -1,0 +1,11 @@
+{
+  "string": {
+    "ShowNotifications": "Hiển thị thông báo",
+    "PlaySound": "Phát âm thanh",
+    "BounceAppIcon": "Nhảy biểu tượng ứng dụng (chỉ macOS)",
+    "ShowBadge": "Hiển thị huy hiệu trên biểu tượng ứng dụng",
+    "SoundAndAppearance": "Âm thanh và giao diện",
+    "HaveGotANotification": "Bạn có một thông báo",
+    "TotalNotificationsCount": "Bạn có {count, plural, =1 {# thông báo} other {# thông báo}} tổng cộng"
+  }
+}

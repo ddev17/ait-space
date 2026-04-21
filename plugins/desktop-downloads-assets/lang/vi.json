@@ -1,0 +1,10 @@
+{
+  "string": {
+    "Downloads": "Tải xuống",
+    "Completed": "Đã hoàn tất",
+    "Cancelled": "Đã huỷ",
+    "Interrupted": "Bị gián đoạn",
+    "Paused": "Đã tạm dừng",
+    "Progressing": "Đang tiến hành"
+  }
+}

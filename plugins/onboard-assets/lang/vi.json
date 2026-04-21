@@ -1,0 +1,19 @@
+{
+  "status": {
+    "RequiredField": "Trường bắt buộc {field}",
+    "FieldsDoNotMatch": "{field} không khớp {field2}",
+    "ConnectingToServer": "Đang kết nối đến máy chủ...."
+  },
+  "string": {
+    "CreateWorkspace": "Tạo không gian làm việc",
+    "LastName": "Họ",
+    "FirstName": "Tên",
+    "Workspace": "Tên không gian làm việc",
+    "FillInProfile": "Điền hồ sơ của bạn",
+    "SetUpPassword": "Thiết lập mật khẩu",
+    "Next": "Tiếp theo",
+    "Skip": "Bỏ qua",
+    "SignUpCompleted": "Đăng ký hoàn tất",
+    "StartUsingHuly": "Bắt đầu sử dụng Huly"
+  }
+}

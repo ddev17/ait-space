@@ -1,0 +1,13 @@
+{
+  "string": {
+    "Inbox": "Hộp thư đến",
+    "ReactedToYourMessage": "đã phản ứng tin nhắn của bạn",
+    "ClearAll": "Xóa tất cả",
+    "InboxIsClear": "Hộp thư đến đã được xóa",
+    "YouDontHaveAnyNewMessages": "Bạn không có tin nhắn mới nào",
+    "ReadAll": "Đọc tất cả",
+    "Clearing": "Đang xóa...",
+    "Reading": "Đang đọc...",
+    "HideUserNames": "Ẩn tên người dùng"
+  }
+}

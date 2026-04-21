@@ -1,0 +1,22 @@
+{
+  "string": {
+      "OnboardingChannelDescription": "Người dùng: {user}; Không gian làm việc: {workspace}",
+      "Error": "Lỗi: ",
+      "InProject": " trong dự án ",
+      "NavigateToSpecial": "{app}: mở {special}",
+      "OpenSpecial": "mở {special} ",
+      "Set": "Đặt ",
+      "To": " thành ",
+      "Open": "mở ",
+      "Workbench": "Bảng làm việc: ",
+      "OnboardingChannel": "Kênh giới thiệu",
+      "OnboardingChannels": "Các kênh giới thiệu",
+      "WorkspaceId": "Mã không gian làm việc",
+      "WorkspaceName": "Tên không gian làm việc",
+      "WorkspaceUrl": "URL không gian làm việc",
+      "Account": "Tài khoản",
+      "UserName": "Tên người dùng",
+      "DisableAIReplies": "Tắt phản hồi AI",
+      "ShowAIReplies": "Hiển thị phản hồi AI"
+  }
+}

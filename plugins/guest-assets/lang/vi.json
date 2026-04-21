@@ -1,0 +1,10 @@
+{
+  "string": {
+    "CreatePublicLink": "Tạo liên kết công khai",
+    "PublicLink": "Liên kết công khai",
+    "Revoke": "Thu hồi",
+    "RevokeConfirmation": "Điều này sẽ khiến liên kết đã chia sẻ trước đó ngừng hoạt động. Bạn có chắc chắn muốn thu hồi liên kết công khai này không?",
+    "LinkWasRevoked": "Liên kết công khai đã được thu hồi",
+    "Copy": "Sao chép"
+  }
+}

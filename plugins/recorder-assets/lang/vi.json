@@ -1,0 +1,33 @@
+{
+  "string": {
+    "Cancel": "Huỷ",
+    "Pause": "Tạm dừng",
+    "Stop": "Dừng",
+    "Resume": "Tiếp tục",
+    "Record": "Ghi hình",
+    "Done": "Xong",
+    "CancelRecording": "Huỷ ghi hình",
+    "CancelRecordingConfirm": "Bạn có chắc chắn muốn huỷ ghi hình không?",
+    "RestartRecording": "Ghi hình lại",
+    "RestartRecordingConfirm": "Bạn có chắc chắn muốn ghi hình lại không?",
+    "ScreenRecordingName": "Ghi hình màn hình {date}",
+    "CameraRecordingName": "Ghi hình máy ảnh {date}",
+    "ClickToSkip": "Nhấn để bỏ qua",
+    "RecordVideo": "Ghi video",
+    "ShareWithAudio": "Chia sẻ kèm âm thanh",
+    "ShareScreen": "Chia sẻ màn hình",
+    "StopSharing": "Dừng chia sẻ",
+    "SelectVideoToRecord": "Bật máy ảnh hoặc chia sẻ màn hình để ghi hình",
+    "CameraSize": "Kích thước máy ảnh",
+    "CameraPos": "Vị trí máy ảnh",
+    "Small": "Nhỏ",
+    "Medium": "Vừa",
+    "Large": "Lớn",
+    "TopLeft": "Trên trái",
+    "TopRight": "Trên phải",
+    "BottomLeft": "Dưới trái",
+    "BottomRight": "Dưới phải",
+    "Resolution": "Độ phân giải",
+    "Original": "Gốc"
+  }
+}

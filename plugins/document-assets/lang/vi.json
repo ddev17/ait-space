@@ -1,0 +1,64 @@
+{
+  "string": {
+    "Document": "Tài liệu",
+    "ParentDocument": "Tài liệu cha",
+    "ChildDocument": "Tài liệu con",
+    "CreateDocument": "Tạo tài liệu",
+    "Documents": "Tài liệu",
+    "CreateAnVersion": "Tạo phiên bản mới",
+    "DocumentNamePlaceholder": "Không tiêu đề",
+    "Name": "Tên",
+    "Cancel": "Hủy",
+    "Version": "Phiên bản",
+    "SearchDocument": "Tìm kiếm tài liệu...",
+    "Snapshot": "Bản chụp",
+    "NoVersions": "Chưa có phiên bản nào",
+    "DocumentApplication": "Tài liệu",
+    "MyDocuments": "Tài liệu của tôi",
+    "Teamspace": "Không gian nhóm",
+    "Teamspaces": "Không gian nhóm",
+    "Labels": "Nhãn",
+    "AddLabel": "Thêm nhãn",
+    "Authors": "Tác giả",
+    "Backlinks": "Liên kết ngược",
+    "History": "Lịch sử",
+    "DescriptionPlaceholder": "nhập chi tiết...",
+    "CreateTeamspace": "Tạo không gian nhóm",
+    "EditTeamspace": "Chỉnh sửa không gian nhóm",
+    "NewTeamspace": "Không gian nhóm mới",
+    "TeamspaceTitle": "Tiêu đề không gian nhóm",
+    "TeamspaceTitlePlaceholder": "Không gian nhóm mới",
+    "TeamspaceDescriptionPlaceholder": "Thêm mô tả ...",
+    "ChooseIcon": "Chọn biểu tượng",
+    "TeamspaceMembers": "Thành viên",
+    "NoParentDocument": "Không có tài liệu cha",
+    "NoBacklinks": "Không có liên kết ngược",
+    "NoHistory": "Không có lịch sử trước đó",
+    "Untitled": "Không tiêu đề",
+
+    "Description": "Mô tả",
+
+    "CopyDocumentUrl": "Sao chép URL tài liệu vào clipboard",
+    "DocumentUrlCopied": "Đã sao chép!",
+
+    "ViewMode": "Xem",
+    "EditMode": "Chỉnh sửa",
+    "SuggestMode": "Gợi ý",
+
+    "CompareTo": "So sánh với...",
+    "Star": "Gắn sao",
+    "Unstar": "Bỏ sao",
+
+    "Lock": "Khóa",
+    "Unlock": "Mở khóa",
+    "Locked": "Đã khóa",
+
+    "ConfigLabel": "Tài liệu",
+    "ConfigDescription": "Tiện ích mở rộng để chỉnh sửa tài liệu cộng tác",
+
+    "Icon": "Biểu tượng",
+    "Color": "Màu sắc",
+    "ForbidCreateTeamspacePermission": "Cấm tạo không gian nhóm",
+    "ForbidCreateTeamspacePermissionDescription": "Cấm người dùng tạo không gian nhóm mới"
+  }
+}

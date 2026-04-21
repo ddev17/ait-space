@@ -1,0 +1,19 @@
+{
+  "string": {
+    "Camera": "Máy ảnh",
+    "Microphone": "Micrô",
+    "Speaker": "Loa",
+    "DefaultCam": "Máy ảnh mặc định",
+    "DefaultMic": "Micrô mặc định",
+    "DefaultSpeaker": "Loa mặc định",
+    "TurnOnCam": "Bật máy ảnh",
+    "TurnOffCam": "Tắt máy ảnh",
+    "TurnOnMic": "Bật micrô",
+    "TurnOffMic": "Tắt micrô",
+    "NoCam": "Không có máy ảnh",
+    "NoMic": "Không có micrô",
+    "NoSpeaker": "Không có loa",
+    "On": "Bật",
+    "Off": "Tắt"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "string": {
+    "GlobalProfile": "Hồ Sơ Toàn Cục",
+    "EditProfile": "Chỉnh sửa hồ sơ",
+    "GeneralInformation": "Thông tin chung",
+    "FirstName": "Tên",
+    "LastName": "Họ",
+    "City": "Thành phố",
+    "Country": "Quốc gia",
+    "Bio": "Tiểu sử",
+    "FirstNamePlaceholder": "Nhập tên",
+    "LastNamePlaceholder": "Nhập họ",
+    "CityPlaceholder": "Nhập thành phố",
+    "CountryPlaceholder": "Nhập quốc gia",
+    "BioPlaceholder": "Hãy kể về bạn...",
+    "Save": "Lưu",
+    "Cancel": "Huỷ",
+    "MaximumLength": "Tối đa {count} ký tự",
+    "Required": "Trường này là bắt buộc",
+    "ProfileVisibility": "Hiển thị hồ sơ",
+    "PublicProfile": "Công khai",
+    "PrivateProfile": "Riêng tư",
+    "PublicProfileDescription": "Hồ sơ của bạn hiển thị với tất cả mọi người",
+    "PrivateProfileDescription": "Hồ sơ của bạn chỉ hiển thị với bạn",
+    "AddBioPlaceholder": "Thêm tiểu sử để giới thiệu về bạn...",
+    "AddLocationPlaceholder": "Thêm vị trí của bạn...",
+    "ProfileNotAvailable": "Hồ sơ không khả dụng"
+  }
+}
