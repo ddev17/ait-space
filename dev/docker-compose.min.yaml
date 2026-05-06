@@ -43,6 +43,10 @@ services:
     links: !override []
     environment:
       - STATS_URL=
+      - TRANSACTOR_URL=wss://space.aitsoftware.io/transactor;;cockroach,
+      - FRONT_URL=https://space.aitsoftware.io
+      - COLLABORATOR_URL=wss://space.aitsoftware.io/collaborator
+      - BRANDING_URL=https://space.aitsoftware.io/branding.json
   workspace_cockroach:
     links: !override
       - cockroach
@@ -61,6 +65,7 @@ services:
     environment:
       - STATS_URL=
       - ACCOUNTS_URL=http://dev-account-1:3000
+      - FRONT_URL=https://space.aitsoftware.io
   collaborator:
     links: !override
       - minio
@@ -87,3 +92,33 @@ services:
         condition: service_started
       account:
         condition: service_started
+  github:
+    image: hardcoreeng/pod-github:latest
+    build: /home/aitsoftwares2/dev/platform/services/github/pod-github/
+    container_name: dev-github-1
+    extra_hosts:
+      - 'huly.local:host-gateway'
+    restart: unless-stopped
+    ports:
+      - 3500:3500
+    volumes:
+      - /home/aitsoftwares2/dev/platform/dev/branding.json:/var/cfg/branding.json:ro
+    environment:
+      - ACCOUNTS_URL=http://dev-account-1:3000
+      - SERVER_SECRET=secret
+      - SERVICE_ID=github-service
+      - FRONT_URL=https://space.aitsoftware.io
+      - APP_ID=3461930
+      - CLIENT_ID=Iv23liWfiWowV8Yy8qXw
+      - CLIENT_SECRET=e05ddea44cd3825694fc03c47d77fc0794ecb4ec
+      - PRIVATE_KEY=-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAxrF/xkLXBYr3kt8XEKeYoQ9WPQCKuuuuLC2WFeFRlLdxVsze\nop0KVEqxVTKtQUohImc5al4wEfgfYjKUA+Qbv7rpYl5zVPEwI758HIQmvWjO0VJ3\n4GUfwKyfN0vGqU/t8pOxzUeiKQwmy01m5Y0NUx9DSze4pnD1wijaMIeezghke92k\nyCPjXphCkaRWyRgYz9NZCev7bAFmlBbjvA6qbkF+0ZU+S2hVgJ8lYcBtHMjiDWFW\nrDV95X3lzfGnYJUF2mv5lE3A3jGcnqPLhtB+t5zN7w3FAG43RQjMG7QVk3VOkiQB\n2Vx9g8xAIXUrEEe4nLEn1nQ/TgxNwFIntOnlIwIDAQABAoIBABzODMUUWZHPJLch\nKnnaojDvRURQuMwCcNysuy5u3OHfeknoJ3qRo7a2oWDFmQJ3GbigGF3IS9W/D+Wv\niW/K+Q7hrQX6xWOSF7WG3v1PV0JsWFdWSlS4tFK9c9OTY7iWAtwA92zYLrUest0U\nWo961GyxgpL8AAP5Kle8jm0srCQYJ/usTJix36DL4Zl2U1TvimsUlj3ycSxHLsal\nWcyw2DZrBHodYCJeu3cBWSQ2BDx1DZQKMATZ+PTAkLhPi3qcviF+l6voepaJKzT1\nFd93wizFv7fXM6uHjFSkKEJ5c6sNsk6w+ns0k5Muww/KPd3kwOeNEQ45Oddu6kQ2\nlAfNsiECgYEA49PDHpIC2RD1xmRlxZkJV+b3ojn+ynqB/khtsrCUHVTriQJqO+6a\nnbrLqJz+nPi1sfN7qO9x0rjGGobqdVHxCDVV+FCp7An0trRluLrswMgbW4cekv2Y\nXs7JSxnsj6aogwixxJkx0onzZV8WeOdDmJHFhuZHPITCuhYiFFXKQNECgYEA30N1\nSwqZ2c/e8BwcFWyoyTEYrk9vwtsEMEhQ/XjNYZp5h6EmlWfavIyMDbAqzciywKEO\nqOLkHXQwD8z9O1JmbfF7LVvi0Haxacc06rcLYxB1+3T6SGHc4cCuwrUoK1nOx3wZ\n20Z/QK+vyNOGgJQhgAmuh3Da9okjl9Z2O5ACI7MCgYA9R8yIAIY7lNBHGOI3ED7v\nIfUh8a+TDvjASQMYuV5dtWXVaIziqf90xbXaGMBzwII+51svyZg4MfM3V2rhO7U1\nnAMP08Kg9tyX+FYUJlNgV3LkX6fdqdC+T6jdRo/W4+EXvdLzKrG4C9soPTdyNeJ8\nu1kCPBaVNLCcFS/9gEXywQKBgQDODK//pbT/9HzIFOlGTJYpuIoStXVr3D4tYVB9\n3jOOVMa8idnWIZcaVIwdRez7JrLyXLHu5Berp0OEEafUS+QEq80Gu7rEsgZinVsV\nFAIKV3LLs9YZX1g/cVjYkeCUwbm5GauzV4ix5nLRYYbMu+l/BXBxx5IN3dtfkqpj\npjCTSQKBgC9s7hY5xEqp7116BK21XQxq+mJ7leyxp85bNGypAih0tcxMkd2k25Pd\nc4oO+jii119qCFiGu7EF1GEonO6VkS6uWtjdH+oXOzrCshl2wHsdTz83HewVzGWe\nBh/Q7DnBf6yo2n1hdIoTTv81jySgIy4kI73dOySG8jY8F/eHuRDT\n-----END RSA PRIVATE KEY-----
+      - WEBHOOK_SECRET=3a7399492c074009e39fb853f870c5008c4bd0d5f7b404010994ff3c384969f4
+      - COLLABORATOR_URL=ws://dev-collaborator-1:3078
+      - BOT_NAME=ait-space[bot]
+      - PORT=3500
+      - BRANDING_PATH=/var/cfg/branding.json
+      - ACCOUNTS_URL=http://dev-account-1:3000
+      - SERVER_SECRET=secret
+      - MINIO_ENDPOINT=http://dev-minio-1:9000
+      - MINIO_ACCESS_KEY=minioadmin
+      - MINIO_SECRET_KEY=minioadmin
