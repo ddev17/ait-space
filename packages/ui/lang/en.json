@@ -58,6 +58,7 @@
     "Czech": "Čeština",
     "German": "Deutsch",
     "Japanese": "日本語",
+    "Korean": "Korean",
     "Turkish": "Türkçe",
     "Vietnamese": "Tiếng Việt",
     "MinutesBefore": "{minutes, plural, =1 {a minute before} other {# minutes before}}",
